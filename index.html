@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Grey Plague · Get the game</title>
+<meta name="description" content="Download and join The Grey Plague, a story RPG built in Minecraft Java 1.21.1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #14161b;
+    --panel: #1c1f26;
+    --panel-2: #23272f;
+    --line: #343843;
+    --text: #e9e5dc;
+    --muted: #a9a59c;
+    --gold: #d9b45a;
+    --gold-soft: #d9b45a22;
+    --teal: #7fc9c4;
+    --warn: #e7a35a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(ellipse at top, #20232b 0%, var(--bg) 60%) fixed, var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  a { color: var(--gold); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  header { text-align: center; padding: 56px 0 28px; }
+  .eyebrow { letter-spacing: .22em; text-transform: uppercase; font-size: 12px; color: var(--gold); font-weight: 600; }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(44px, 9vw, 72px);
+    line-height: 1; margin: 14px 0 10px; letter-spacing: .02em;
+  }
+  .tag { color: var(--muted); font-size: 18px; margin: 0; }
+  .rule { width: 120px; height: 1px; background: var(--gold); margin: 22px auto 0; opacity: .7; }
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 30px; margin: 0 0 6px;
+  }
+  section { margin: 28px 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  .need { color: var(--muted); margin: 0 0 14px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; }
+  ol.steps > li {
+    counter-increment: s; position: relative; padding: 18px 18px 18px 64px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px;
+  }
+  ol.steps > li::before {
+    content: counter(s); position: absolute; left: 18px; top: 18px;
+    width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid var(--gold); color: var(--gold); font-weight: 600; font-size: 14px;
+  }
+  ol.steps h3 { margin: 0 0 4px; font-size: 17px; }
+  ol.steps p { margin: 6px 0; }
+  .expect { color: var(--teal); font-size: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+    background: var(--gold); color: #1a1608; font-weight: 600; border: 0; border-radius: 8px;
+    padding: 10px 16px; font-size: 15px; cursor: pointer; margin: 6px 8px 0 0;
+  }
+  .btn.ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+  .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+  .files { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+  .files td { padding: 10px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  .files td:last-child { text-align: right; white-space: nowrap; }
+  .files .what { color: var(--muted); font-size: 14px; }
+  code, .addr { font-family: ui-monospace, Consolas, monospace; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 14px; }
+  .addr-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .addr { font-size: 16px; padding: 8px 12px; word-break: break-all; }
+  .keys { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; }
+  .key { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 14px; }
+  kbd { display: inline-block; min-width: 26px; text-align: center; border: 1px solid var(--gold); color: var(--gold); border-radius: 5px; padding: 0 6px; margin-right: 6px; font: 600 13px/22px Inter, sans-serif; }
+  .note { border-left: 3px solid var(--warn); padding: 8px 12px; background: #e7a35a12; border-radius: 0 8px 8px 0; font-size: 15px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 2px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 30px 0 50px; }
+  .copied { color: var(--teal); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">A Minecraft RPG</div>
+    <h1>The Grey Plague</h1>
+    <p class="tag">Choose your side. Forge your story.</p>
+    <div class="rule"></div>
+  </header>
+
+  <section class="card">
+    <h2>Before you start</h2>
+    <p class="need">You need <strong>Minecraft: Java Edition</strong> (a paid Microsoft account), the free <a href="https://www.curseforge.com/download/app">CurseForge app</a>, and your Minecraft username added to the server's whitelist (ask Jack or Lauren).</p>
+    <p class="need" style="margin:0">The game runs on Minecraft 1.21.1 with NeoForge. CurseForge installs both for you.</p>
+  </section>
+
+  <section>
+    <h2>Get playing in five steps</h2>
+    <ol class="steps">
+      <li>
+        <h3>Install the modpack</h3>
+        <p>Open CurseForge, choose Minecraft, then add the Grey Plague pack.</p>
+        <a class="btn" id="pack-link" href="#" aria-disabled="true">Modpack link (coming soon)</a>
+        <p class="expect">You'll have a profile you can click Play on.</p>
+      </li>
+      <li>
+        <h3>Download our three mods</h3>
+        <p>These hold the NPC art, Lumina the companion, and the key layout. Get the zip, or each jar on its own.</p>
+        <a class="btn" href="downloads/rpg-client-mods.zip" download>Download all three (.zip)</a>
+        <table class="files">
+          <tr><td><strong>rpg_assets 1.0.0</strong><div class="what">Story NPC skins and the pack's art</div></td><td><a href="downloads/rpg_assets-1.0.0.jar" download>.jar · 71 KB</a></td></tr>
+          <tr><td><strong>rpg_guide 0.2.0</strong><div class="what">Lumina, the companion journal</div></td><td><a href="downloads/rpg_guide-0.2.0.jar" download>.jar · 113 KB</a></td></tr>
+          <tr><td><strong>rpg_keys 1.0.0</strong><div class="what">Sets the pack's keys so nothing clashes</div></td><td><a href="downloads/rpg_keys-1.0.0.jar" download>.jar · 4 KB</a></td></tr>
+        </table>
+        <p class="note" style="margin-top:12px">Your browser may warn that a .jar "can harm your computer." These are our own mods; choose Keep.</p>
+      </li>
+      <li>
+        <h3>Put the mods in the profile's mods folder</h3>
+        <p>In CurseForge, right-click the profile and choose <strong>Open Folder</strong>, then open <code>mods</code>. Unzip the download and drop the three <code>.jar</code> files in.</p>
+        <p class="expect">The mods folder now has rpg_assets, rpg_guide and rpg_keys next to the pack's other mods.</p>
+      </li>
+      <li>
+        <h3>Join the server</h3>
+        <p>Click Play. In Minecraft choose <strong>Multiplayer → Add Server</strong> and paste this address:</p>
+        <div class="addr-row">
+          <span class="addr" id="addr">chords-myself.tun.ply.gg</span>
+          <button class="btn ghost" id="copy" type="button">Copy address</button>
+          <span class="copied" id="copied" hidden>Copied</span>
+        </div>
+        <p class="expect">When asked about the server resource pack, choose Yes. It loads the NPC skins.</p>
+      </li>
+      <li>
+        <h3>Start the story</h3>
+        <p>You arrive in Brindle. Open the Quest Book and talk to Herald Tobin to answer the Queen's call and choose your class.</p>
+        <p class="expect">Tobin's first quest, Answer the Summons, completes.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Keys</h2>
+    <div class="keys">
+      <div class="key"><kbd>R</kbd>Hold for the ability wheel</div>
+      <div class="key"><kbd>Q</kbd>Cast your spell</div>
+      <div class="key"><kbd>K</kbd>Class skill tree</div>
+      <div class="key"><kbd>G</kbd>Ask Lumina</div>
+      <div class="key"><kbd>V</kbd>Coin wallet</div>
+      <div class="key"><kbd>H</kbd>Curios slots</div>
+      <div class="key"><kbd>Z</kbd>Drop item</div>
+    </div>
+  </section>
+
+  <section id="world">
+    <h2>Playing offline</h2>
+    <div class="card">
+      <p class="need" style="margin:0 0 8px">You don't need the world to join the server. To explore on your own, download the world and put it in the profile's <code>saves</code> folder.</p>
+      <a class="btn ghost" id="world-link" href="#" aria-disabled="true">World download (coming soon)</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>If something goes wrong</h2>
+    <details><summary>NPCs are purple and black squares</summary><p>rpg_assets isn't in your mods folder, or you said No to the resource pack. Add the jar, then rejoin and accept the pack.</p></details>
+    <details><summary>"You are not white-listed on this server"</summary><p>Send Jack or Lauren your exact Minecraft username and try again once they've added you.</p></details>
+    <details><summary>Can't connect, or the connection times out</summary><p>The server runs on a laptop and may be off. Check with Jack or Lauren that it's up.</p></details>
+    <details><summary>Lumina doesn't answer</summary><p>Lumina needs rpg_guide on your side and the server's AI running on its side. If the journal opens but stays quiet, the server's AI is off.</p></details>
+    <details><summary>The game crashes on launch</summary><p>Make sure you added only the three jars above and didn't update the pack's other mods inside CurseForge.</p></details>
+  </section>
+
+  <footer>
+    Built by Jack and Lauren for a class project, Fall 2026.<br>
+    Map: Falcon's Rock by Studio-Winthor. Not affiliated with Mojang or Microsoft.
+  </footer>
+</div>
+<script>
+  // Fill these in when the links exist. Empty means the button stays disabled.
+  var LINKS = {
+    pack: "",
+    world: ""
+  };
+  function setLink(id, url, label) {
+    var a = document.getElementById(id);
+    if (!a || !url) return;
+    a.href = url; a.removeAttribute("aria-disabled"); a.textContent = label;
+    a.target = "_blank"; a.rel = "noopener";
+  }
+  setLink("pack-link", LINKS.pack, "Get the modpack");
+  setLink("world-link", LINKS.world, "Download the world");
+
+  document.getElementById("copy").addEventListener("click", function () {
+    var text = document.getElementById("addr").textContent.trim();
+    var done = function () {
+      var c = document.getElementById("copied"); c.hidden = false;
+      setTimeout(function () { c.hidden = true; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () {});
+    } else {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById("addr"));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      try { document.execCommand("copy"); done(); } catch (e) {}
+    }
+  });
+</script>
+</body>
+</html>
