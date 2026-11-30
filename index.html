@@ -101,29 +101,18 @@
   </section>
 
   <section>
-    <h2>Get playing in five steps</h2>
+    <h2>Get playing in four steps</h2>
     <ol class="steps">
       <li>
-        <h3>Install the modpack</h3>
-        <p>Open CurseForge, choose Minecraft, then add the Grey Plague pack.</p>
-        <a class="btn" id="pack-link" href="#" aria-disabled="true">Modpack link (coming soon)</a>
-        <p class="expect">You'll have a profile you can click Play on.</p>
+        <h3>Download the modpack</h3>
+        <p>One file with every mod, our three custom mods and the pack's settings.</p>
+        <a class="btn" href="downloads/The-Grey-Plague-1.0.zip" download>Download The Grey Plague 1.0 (.zip · 308 KB)</a>
+        <p class="expect">Keep it zipped. CurseForge reads the zip as it is.</p>
       </li>
       <li>
-        <h3>Download our three mods</h3>
-        <p>These hold the NPC art, Lumina the companion, and the key layout. Get the zip, or each jar on its own.</p>
-        <a class="btn" href="downloads/rpg-client-mods.zip" download>Download all three (.zip)</a>
-        <table class="files">
-          <tr><td><strong>rpg_assets 1.0.0</strong><div class="what">Story NPC skins and the pack's art</div></td><td><a href="downloads/rpg_assets-1.0.0.jar" download>.jar · 71 KB</a></td></tr>
-          <tr><td><strong>rpg_guide 0.2.0</strong><div class="what">Lumina, the companion journal</div></td><td><a href="downloads/rpg_guide-0.2.0.jar" download>.jar · 113 KB</a></td></tr>
-          <tr><td><strong>rpg_keys 1.0.0</strong><div class="what">Sets the pack's keys so nothing clashes</div></td><td><a href="downloads/rpg_keys-1.0.0.jar" download>.jar · 4 KB</a></td></tr>
-        </table>
-        <p class="note" style="margin-top:12px">Your browser may warn that a .jar "can harm your computer." These are our own mods; choose Keep.</p>
-      </li>
-      <li>
-        <h3>Put the mods in the profile's mods folder</h3>
-        <p>In CurseForge, right-click the profile and choose <strong>Open Folder</strong>, then open <code>mods</code>. Unzip the download and drop the three <code>.jar</code> files in.</p>
-        <p class="expect">The mods folder now has rpg_assets, rpg_guide and rpg_keys next to the pack's other mods.</p>
+        <h3>Import it into CurseForge</h3>
+        <p>Open CurseForge and choose <strong>Minecraft</strong>. Click <strong>Create Custom Profile</strong>, then the <strong>Import</strong> link, and pick the zip you downloaded.</p>
+        <p class="expect">CurseForge downloads 28 mods and NeoForge. A profile called The Grey Plague appears with a Play button.</p>
       </li>
       <li>
         <h3>Join the server</h3>
@@ -156,21 +145,25 @@
     </div>
   </section>
 
-  <section id="world">
-    <h2>Playing offline</h2>
-    <div class="card">
-      <p class="need" style="margin:0 0 8px">You don't need the world to join the server. To explore on your own, download the world and put it in the profile's <code>saves</code> folder.</p>
-      <a class="btn ghost" id="world-link" href="#" aria-disabled="true">World download (coming soon)</a>
-    </div>
+  <section class="card">
+    <h2>Our mods on their own</h2>
+    <p class="need">They're already inside the modpack. Download them here only to update a profile you set up earlier: drop the jars into the profile's <code>mods</code> folder (right-click the profile, <strong>Open Folder</strong>, then <code>mods</code>).</p>
+    <a class="btn ghost" href="downloads/rpg-client-mods.zip" download>All three (.zip)</a>
+    <table class="files">
+      <tr><td><strong>rpg_assets 1.0.0</strong><div class="what">Story NPC skins and the pack's art</div></td><td><a href="downloads/rpg_assets-1.0.0.jar" download>.jar · 71 KB</a></td></tr>
+      <tr><td><strong>rpg_guide 0.2.0</strong><div class="what">Lumina, the companion journal</div></td><td><a href="downloads/rpg_guide-0.2.0.jar" download>.jar · 113 KB</a></td></tr>
+      <tr><td><strong>rpg_keys 1.0.0</strong><div class="what">Sets the pack's keys so nothing clashes</div></td><td><a href="downloads/rpg_keys-1.0.0.jar" download>.jar · 4 KB</a></td></tr>
+    </table>
+    <p class="note" style="margin-top:12px">Your browser may warn that a .jar "can harm your computer." These are our own mods; choose Keep.</p>
   </section>
 
   <section>
     <h2>If something goes wrong</h2>
-    <details><summary>NPCs are purple and black squares</summary><p>rpg_assets isn't in your mods folder, or you said No to the resource pack. Add the jar, then rejoin and accept the pack.</p></details>
+    <details><summary>NPCs are purple and black squares</summary><p>You said No to the server resource pack, or rpg_assets is missing from the profile's mods folder. Rejoin and accept the pack, or add the jar from "Our mods on their own".</p></details>
     <details><summary>"You are not white-listed on this server"</summary><p>Send Jack or Lauren your exact Minecraft username and try again once they've added you.</p></details>
     <details><summary>Can't connect, or the connection times out</summary><p>The server runs on a laptop and may be off. Check with Jack or Lauren that it's up.</p></details>
     <details><summary>Lumina doesn't answer</summary><p>Lumina needs rpg_guide on your side and the server's AI running on its side. If the journal opens but stays quiet, the server's AI is off.</p></details>
-    <details><summary>The game crashes on launch</summary><p>Make sure you added only the three jars above and didn't update the pack's other mods inside CurseForge.</p></details>
+    <details><summary>The game crashes on launch</summary><p>Don't update the pack's mods inside CurseForge; the server expects these exact versions. If it still crashes, delete the profile and import the zip again.</p></details>
   </section>
 
   <footer>
@@ -179,20 +172,6 @@
   </footer>
 </div>
 <script>
-  // Fill these in when the links exist. Empty means the button stays disabled.
-  var LINKS = {
-    pack: "",
-    world: ""
-  };
-  function setLink(id, url, label) {
-    var a = document.getElementById(id);
-    if (!a || !url) return;
-    a.href = url; a.removeAttribute("aria-disabled"); a.textContent = label;
-    a.target = "_blank"; a.rel = "noopener";
-  }
-  setLink("pack-link", LINKS.pack, "Get the modpack");
-  setLink("world-link", LINKS.world, "Download the world");
-
   document.getElementById("copy").addEventListener("click", function () {
     var text = document.getElementById("addr").textContent.trim();
     var done = function () {
